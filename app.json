@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Getlink Mission Tunnel",
+    "slug": "getlink",
+    "scheme": "getlink-mission",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Getlink Mission Tunnel uses your location during the Eurotunnel crossing to automatically detect border controls and tunnel entry."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Getlink Mission Tunnel to detect your position along the Channel Tunnel crossing."
+        }
+      ]
+    ]
+  }
+}
